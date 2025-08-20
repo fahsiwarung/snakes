@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #222;
+    color: #eee;
+}
+
+.running-text-container {
+    width: 100%;
+    text-align: center;
+    font-size: 1.2em;
+    padding: 5px 0;
+    background-color: #444;
+    border-bottom: 2px solid #555;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+
+canvas {
+    border: 2px solid white;
+    margin-top: 50px; /* Jarak dari running text */
+}
+
+h1 {
+    font-size: 2em;
+    margin: 10px 0;
+}
+
+#skor {
+    margin-top: 10px;
+    font-size: 1.5em;
+}
+
+.tombol-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#tombolMainLagi {
+    background-color: #28a745;
+    color: white;
+}
+
+#tombolMainLagi:hover {
+    background-color: #218838;
+}
+
+#tombolKeluar {
+    background-color: #dc3545;
+    color: white;
+}
+
+#tombolKeluar:hover {
+    background-color: #c82333;
+}
+
+footer {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    font-size: 0.9em;
+    color: #aaa;
+}
